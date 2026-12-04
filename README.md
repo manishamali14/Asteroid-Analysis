@@ -8,7 +8,9 @@ In this project I explored a dataset of around 958,000 asteroids to understand h
 
 The dataset has 958,524 rows and 45 columns. It includes the name and ID of each asteroid, its class, NEO and PHA flags, absolute magnitude (H), diameter, albedo and orbit details like eccentricity, inclination and MOID.
 
-The file is around 450 MB so it is too big for GitHub. You can download it from [Kaggle](https://www.kaggle.com/datasets/manishamali/asteroid-dataset-analysis).
+The data comes from the NASA JPL Small Body Database and was shared on Kaggle by Mir Sakhawat Hossain. The file is around 450 MB so it is too big for GitHub, but you can download it here:
+
+https://www.kaggle.com/datasets/sakhawat18/asteroid-dataset
 
 ## Requirements
 
